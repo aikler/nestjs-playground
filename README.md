@@ -74,6 +74,6 @@ Volodymyr Hrebeniuk
 
 Backend Developer (Node.js / NestJS)
 
-Based in the Netherlands ????
+Based in the Netherlands
 
 LinkedIn: https://www.linkedin.com/in/volodymyr-h-7868a740/
